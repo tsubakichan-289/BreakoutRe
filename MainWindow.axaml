@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="600"
+        x:Class="BreakoutRe.MainWindow"
+        Title="F# Breakout"
+        Width="900" Height="600"
+        MinWidth="640" MinHeight="480">
+    <Grid RowDefinitions="Auto,*" Background="#0f131a">
+        <Border Background="#111823" Padding="12">
+            <TextBlock Name="StatusText"
+                       Foreground="#e6f0ff"
+                       FontSize="16"
+                       Text="Loading..." />
+        </Border>
+        <Canvas Name="GameCanvas"
+                Grid.Row="1"
+                Background="#1b2230"
+                ClipToBounds="True" />
+    </Grid>
+</Window>
